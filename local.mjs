@@ -6,6 +6,9 @@ import { Readable } from 'node:stream';
 import { exec } from 'node:child_process';
 import site from './netlify/edge-functions/site.js';
 
+try { globalThis.SITE_SETTINGS = { ...await import('./settings.js') }; }
+catch (e) { console.log(e.code === 'ERR_MODULE_NOT_FOUND' ? 'settings.js is missing from this folder.' : 'settings.js has a typing mistake: ' + e.message); process.exit(1); }
+
 const PORT = +process.env.PORT || 8888, URL0 = `http://localhost:${PORT}`, ROOT = path.join(import.meta.dirname, 'public');
 const TYPE = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.txt': 'text/plain; charset=utf-8' };
 async function file(p) {
