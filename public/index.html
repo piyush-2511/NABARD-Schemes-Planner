@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>NABARD schemes in Jharkhand</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent guide to NABARD schemes in Jharkhand: 37 schemes explained, past projects, a map of 24 districts and 260 blocks, and a proposal planner for NGOs.">
+<meta name="theme-color" content="#5c1420">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#190c0d);--ink:light-dark(#241011,#f7ebe6);--mute:light-dark(#6d5250,#c4a7a1);--line:light-dark(#dccbc6,#4a2c2d);--field:light-dark(#f3dfd6,#2a1416);--panel:light-dark(#fff,#221113);--deep:#5c1420;--ochre:#f3b229;--link:light-dark(#8c1c2c,#ffb9a6);
+--c0:light-dark(#fff6f0,#40211f);--c1:light-dark(#f2c3ae,#6b2d2a);--c2:light-dark(#dc8a74,#994239);--c3:light-dark(#b04345,#d0705a);--c4:light-dark(#701524,#f7c3a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0;font-weight:800;text-wrap:balance}h1{font-size:clamp(30px,4vw,44px)}h2{font-size:clamp(27px,3vw,36px)}h3{font-size:20px}
+p{margin:0;max-width:68ch}a{color:var(--link)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(16px,calc((100vw - 1240px)/2))}
+header.band{background:var(--deep);color:#fff;padding-block:22px}header p{margin-top:6px;color:#f6d9d0}
+button,select,input,textarea{font:inherit;color:inherit;min-height:44px;border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:8px 12px;font-size:16px;width:100%}
+button{cursor:pointer;width:auto;font-weight:600}button.go{background:var(--ochre);color:#2b1500;border-color:var(--ochre)}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+label{display:grid;gap:3px;font-size:15px;font-weight:600}
+#work{background:var(--field);padding-block:0;padding-inline:0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+#mapbox{padding:18px clamp(12px,2vw,28px) 24px max(16px,calc((100vw - 1240px)/2))}
+@media(min-width:861px){#mapbox{position:sticky;top:52px;align-self:start}}
+#ctl{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:560px}
+#map{display:block;width:100%;height:auto;margin-top:8px}
+#map path{stroke:var(--field);stroke-width:1.6;cursor:pointer;vector-effect:non-scaling-stroke}#map path:hover{filter:brightness(.92)}
+#map path:focus{outline:none}#map path:focus-visible{stroke:var(--ochre);stroke-width:4}
+#map path.on{stroke:var(--ochre);stroke-width:4}
+#map text{pointer-events:none;text-anchor:middle;font-weight:600}#map .v{font-weight:800}
+#key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;margin-top:6px}#key i{display:inline-block;width:18px;height:14px;margin-right:5px;vertical-align:-2px;border:1px solid var(--line)}
+#info{background:var(--panel);padding:20px max(16px,calc((100vw - 1240px)/2)) 28px clamp(16px,2vw,28px);display:grid;gap:18px;align-content:start}
+#info h2{font-size:34px}.sub{color:var(--mute);font-size:15px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 14px}.nums b{display:block;font-size:24px;line-height:1.15;font-weight:800}.nums span{font-size:14px;color:var(--mute)}
+.bar{display:grid;grid-template-columns:9.5em 1fr 3.6em;gap:8px;align-items:center;font-size:15px}.bar i{display:block;height:12px;background:var(--c3)}.bar u{display:block;background:var(--field);text-decoration:none}.bar b{text-align:right}
+.fit{display:grid;gap:12px}.fit>div{display:grid;grid-template-columns:7em 1fr;gap:2px 10px;align-items:start}.fit b{font-size:18px}.fit .dots{display:flex;gap:3px;padding-top:8px}.fit .dots i{width:16px;height:10px;background:var(--field);border:1px solid var(--line)}.fit .dots i.y{background:var(--ochre);border-color:var(--ochre)}.fit p{grid-column:1/-1;font-size:15px}
+.pl{list-style:none;margin:8px 0 0;padding:0}.pl li{padding:9px 0;border-top:1px solid var(--line);font-size:15px}.pl small,td small{color:var(--mute);font-size:14px;display:block}
+.tag{display:inline-block;font-weight:800;font-size:14px;padding:0 7px;border-radius:4px;background:var(--deep);color:#fff;margin-right:6px}.tag.LEDP,.tag.MEDP{background:var(--ochre);color:#2b1500}.tag.SDP{background:light-dark(#241011,#f7ebe6);color:var(--bg)}.tag.Other{background:var(--field);color:var(--ink)}
+.blk{font-size:15px}.blk mark{background:var(--ochre);color:#2b1500;padding:0 4px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.first{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:0;margin-top:22px;border-top:3px solid var(--ink)}.first article{padding:16px 18px 18px 0;display:grid;gap:8px;align-content:start;grid-template-rows:auto auto 1fr auto}.first .m{font-size:27px;font-weight:800;line-height:1.1}.first .m small{display:block;font-size:14px;font-weight:400;color:var(--mute);margin-top:3px}
+
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;align-items:end;margin-top:18px}form .w{grid-column:span 2}
+#est{margin-top:12px;font-size:17px}#est b{font-size:24px}
+table{border-collapse:collapse;width:100%;margin-top:16px;font-size:15px}th{text-align:left;border-bottom:2px solid var(--ink);padding:6px 10px 6px 0;font-size:14px}td{border-bottom:1px solid var(--line);padding:9px 10px 9px 0;vertical-align:top}.r{text-align:right}
+#tot{font-size:18px;margin-top:14px}.note{color:var(--mute);font-size:15px}
+#rules{background:var(--deep);color:#fff}#rules table td,#rules table th{border-color:#8f4a50}#rules .note{color:#f6d9d0}#rules a{color:#ffd9a0}
+dialog{border:0;border-radius:8px;padding:22px;width:min(520px,calc(100vw - 32px));background:var(--panel);color:var(--ink)}dialog::backdrop{background:#190c0dbb}
+#toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:6px;display:flex;gap:12px;align-items:center;max-width:calc(100vw - 32px)}#toast[hidden]{display:none}#toast button{background:none;border:0;color:inherit;text-decoration:underline;padding:0 6px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px 40px;margin-top:18px}.two ul,.two ol{margin:8px 0 0;padding-left:20px}.two li{margin-bottom:7px}
+@media(max-width:860px){#work{grid-template-columns:minmax(0,1fr)}#mapbox{padding-inline:16px}#info{padding-inline:16px}form .w{grid-column:auto}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:600}.stack td:empty{display:none}.nums{grid-template-columns:1fr 1fr}}
+button,a,select,#map path{touch-action:manipulation}summary{min-height:44px;padding-block:10px;cursor:pointer;font-weight:600}#more{margin-top:16px}
+footer.band{background:var(--deep);color:#f6d9d0;padding-block:22px;font-size:15px}footer p+p{margin-top:6px}
+[hidden]{display:none!important}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);border-top:1px solid #8f4a50;padding-inline:max(8px,calc((100vw - 1240px)/2 - 12px));display:flex;overflow-x:auto}
+nav a{color:#fff;text-decoration:none;font-weight:600;padding:12px;min-height:48px;border-bottom:4px solid transparent;white-space:nowrap}nav a[aria-current]{border-color:var(--ochre)}
+header .sm{font-size:14px}
+#ctl{max-width:none;grid-template-columns:repeat(3,1fr)}
+#crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;min-height:44px}#crumb b{font-size:20px}
+.seg{display:inline-flex}.seg button{border-radius:0}.seg button:first-child{border-radius:6px 0 0 6px}.seg button:last-child{border-radius:0 6px 6px 0;border-left:0}.seg [aria-pressed=true]{background:var(--ochre);color:#2b1500;border-color:var(--ochre)}
+#map path.far{fill:var(--panel)}#map path.line{fill:none;stroke:var(--ink);stroke-width:1.6;pointer-events:none}#map path.none{fill:var(--panel);stroke-dasharray:3 3;stroke:var(--mute)}
+#map .halo{paint-order:stroke;stroke:var(--panel);stroke-width:.28em;stroke-linejoin:round}
+#hov{font-size:15px;min-height:1.5em;margin-top:6px}
+.tag{background:var(--field);color:var(--ink);border:1px solid var(--line)}.tag.TDF{background:var(--deep);color:#fff;border-color:var(--deep)}.tag.LEDP,.tag.MEDP{border-color:var(--ochre)}
+.bt{width:100%;margin-top:8px}.bt td,.bt th{padding:0 8px 0 0}.bt td{vertical-align:middle}.bt button{border:0;background:none;padding:0;min-height:44px;color:var(--link);text-decoration:underline;text-align:left}
+.hint{display:grid;grid-template-columns:8.6em 1fr;gap:4px 12px;margin-top:8px;font-size:15px}.hint b{font-size:16px}.hint>*{padding-block:4px}
+#sw{display:grid;grid-template-columns:290px minmax(0,1fr);gap:0 44px;align-items:start}
+#slist{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;padding-right:6px}#slist h3{font-size:14px;color:var(--mute);margin:16px 0 4px;font-weight:600}#slist a{display:flex;justify-content:space-between;gap:8px;align-items:center;min-height:40px;padding:4px 10px;color:var(--ink);text-decoration:none;border-radius:6px;font-weight:600}#slist a:hover{background:var(--field)}#slist a[aria-current]{background:var(--ochre);color:#2b1500}#slist small{font-weight:400;font-size:13px;white-space:nowrap}
+#spick{display:none;margin-bottom:18px}
+#sd{display:grid;gap:24px;max-width:820px}#sd .big{font-size:20px;line-height:1.45}#sd h2 small{display:block;font-size:18px;font-weight:600;color:var(--mute);margin-top:6px}#sd ul{margin:8px 0 0;padding-left:20px}#sd li{margin-bottom:7px}
+.st{display:inline-block;font-weight:600;font-size:15px;padding:3px 10px;border-radius:6px;border:1px solid var(--line)}.st.apply{background:var(--ochre);color:#2b1500;border-color:var(--ochre)}.st.stop{background:var(--deep);color:#fff;border-color:var(--deep)}
+.facts{display:grid;grid-template-columns:9em 1fr;border-top:2px solid var(--ink)}.facts>*{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);margin:0}.facts dt{font-weight:600}
+.idea{background:var(--field);padding:18px 20px;border-radius:8px}
+#tots{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px 24px;margin:20px 0 26px}#tots b{display:block;font-size:30px;line-height:1.1;font-weight:800}#tots span{font-size:15px;color:var(--mute)}
+#steps{padding-left:22px;max-width:70ch}#steps li{margin-bottom:10px}
+@media(max-width:860px){#sw{display:block}#slist{display:none}#spick{display:grid}}
+@media(max-width:600px){#map path.on{stroke-width:2.5}#ctl{grid-template-columns:1fr 1fr}#ctl label:last-child{grid-column:1/-1}nav a{padding:12px 9px}.facts{grid-template-columns:1fr}.facts dt{border:0;padding-bottom:0}.facts dd{padding-top:2px}.hint{grid-template-columns:1fr}.hint p{padding-top:0}
+header.band{padding-block:14px}h1{font-size:26px}header p{font-size:15px;line-height:1.4;margin-top:4px}header .sm{font-size:13px}
+#pf,#ff{grid-template-columns:1fr 1fr}#pf .w,#pf button,#ff label:first-child,#ff button{grid-column:1/-1}#tots{grid-template-columns:1fr 1fr}#tots b{font-size:25px}
+#at tr{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding-block:12px}#at td{display:block;padding:0;text-align:start}#at td::before{display:none}#at td:nth-child(4){order:-1;width:100%;font-weight:600;font-size:16px}#at td:nth-child(5){width:100%}#at td:nth-child(7):not(:empty)::before{display:inline;float:none;margin:0;content:"Grant ₹ lakh ";font-weight:400}}
+header.band{position:relative}#out{position:absolute;top:18px;right:max(16px,calc((100vw - 1240px)/2));margin:0;display:block}#out button{background:none;color:#fff;border-color:#b07a7f}
+#v-ask .band{max-width:calc(820px + 2*max(16px,calc((100vw - 1240px)/2)));padding-bottom:0}#chat{display:grid;gap:14px;margin-top:18px;min-height:32vh;align-content:start}#chat .row button{text-align:left}.me{justify-self:end;background:var(--deep);color:#fff;padding:10px 14px;border-radius:12px 12px 2px 12px;max-width:85%;white-space:pre-wrap;overflow-wrap:anywhere}.ai{overflow-wrap:anywhere}.ai p,.ai ul,.ai ol{margin:0 0 10px;max-width:68ch}.ai ul,.ai ol{padding-left:22px}.ai li{margin-bottom:4px}.ai.err{background:var(--field);padding:12px 14px 2px;border-radius:8px}
+#askf{position:sticky;bottom:0;background:var(--bg);display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end;padding-block:12px;margin-top:14px;border-top:1px solid var(--line)}#askf textarea{resize:vertical;min-height:48px;height:64px;max-height:40vh}#askf button{min-height:48px;min-width:76px}
+@media(max-width:600px){header.band h1{padding-right:92px}#out{top:12px}nav a{padding-inline:8px}}
+</style>
+</head><body>
+<header class="band"><h1>NABARD schemes in Jharkhand</h1><p>Every scheme explained, past projects by district and block, and a plan for your own proposals.</p><p class="sm">An independent planning guide. This is not NABARD's website.</p><form method="post" action="/logout" id="out"><button>Log out</button></form></header>
+<nav aria-label="Pages"><a href="#map-view" data-v="map">Map</a><a href="#schemes" data-v="schemes">Schemes</a><a href="#ask-ai" data-v="ask">Ask AI</a><a href="#projects" data-v="projects">Projects</a><a href="#my-plan" data-v="plan">Plan</a><a href="#how-to-apply" data-v="apply">Apply</a></nav>
+<p id="noserver" role="alert" hidden style="max-width:none;background:var(--ochre);color:#2b1500;padding:12px max(16px,calc((100vw - 1240px)/2));font-weight:600">Login and Ask AI are off because this page was opened without its server, for example with Live Server. Double-click start.cmd in the nabard-netlify folder instead.</p>
+<main>
+<div id="v-map">
+<section id="work">
+ <div id="mapbox">
+  <div id="ctl"><label>Colour the map by<select id="layer"></select></label><label>District<select id="goto"></select></label><label>Find a block<input id="fb" type="search" list="fbl" placeholder="Type a block name" autocomplete="off"><datalist id="fbl"></datalist></label></div>
+  <div id="crumb"></div>
+  <svg id="map" viewBox="-6 -6 1012 808" role="group" aria-label="Map of Jharkhand districts and blocks"></svg>
+  <div id="hov"></div><div id="key"></div>
+ </div>
+ <div id="info"></div>
+</section>
+</div>
+<div id="v-schemes" hidden><section class="band"><label id="spick">Choose a scheme<select id="ss"></select></label><div id="sw"><div id="slist"></div><article id="sd"></article></div></section></div>
+<div id="v-projects" hidden><section class="band">
+ <h2>NABARD projects in Jharkhand</h2>
+ <div id="tots"></div>
+ <p>The table lists projects that public sources name. It is complete only for tribal projects up to March 2016 and the 32 farmer companies of 2021. Most MEDP and LEDP work is missing, so ask each DDM for the local list.</p>
+ <form id="ff"><label>Search<input id="q" type="search" placeholder="Organisation, block or activity"></label><label>Scheme<select id="fs"></select></label><label>District<select id="fd"></select></label><button type="button" id="addp">Add a project you know of</button></form>
+ <p class="note" id="cnt" style="margin-top:10px"></p>
+ <table class="stack"><thead><tr><th>District</th><th>Scheme</th><th>Year</th><th>Organisation</th><th>Activity and place</th><th class="r">Reach</th><th class="r">Grant, ₹ lakh</th></tr></thead><tbody id="at"></tbody></table>
+ <button id="more" type="button">Show all</button>
+</section></div>
+<div id="v-plan" hidden><section class="band" style="background:var(--field)">
+ <h2>Your proposal plan</h2>
+ <form id="pf">
+  <label>District<select id="p-d"></select></label>
+  <label>Block<select id="p-b"></select></label>
+  <label>Scheme<select id="p-s"><option>MEDP</option><option>LEDP</option><option>TDF</option><option>SDP</option><option>FPO</option></select></label>
+  <label id="secwrap">Sector<select id="p-f"><option value="farm">Farm</option><option value="off">Off-farm</option></select></label>
+  <label><span id="p-nl">People</span><input id="p-n" type="number" min="1" max="2000" value="40"></label>
+  <label class="w">Activity<input id="p-a" list="acts" maxlength="120" placeholder="Type or pick an idea"><datalist id="acts"></datalist></label>
+  <button class="go">Add to plan</button>
+ </form>
+ <div id="est"></div>
+ <table class="stack"><thead><tr><th>District</th><th>Proposal</th><th class="r">People</th><th class="r">Estimate</th><th>Stage</th><th>Notes</th><th></th></tr></thead><tbody id="pt"></tbody></table>
+ <p id="tot"></p>
+ <div class="row" style="margin-top:14px"><button id="copyplan">Copy plan for Excel</button><span class="note" id="where"></span></div>
+</section><section class="band" id="start">
+ <h2>Four applications to consider first</h2>
+ <p style="margin-top:10px">Stay close to home for MEDP, LEDP and SDP, where your groups and two past NABARD MEDPs already count. Hazaribagh, Chatra and Giridih are each under 10% ST, so a TDF project belongs in a tribal area next door.</p>
+ <div class="first" id="first"></div>
+ <p class="note" style="margin-top:14px">These are suggestions for discussion with the District Development Manager (DDM), not NABARD advice. Amounts come from the norms and averages explained under “How the money works”.</p>
+</section></div>
+<div id="v-apply" hidden><section class="band"><h2>How to apply, step by step</h2>
+ <p style="margin-top:10px">This order is a working suggestion for a small NGO. NABARD's own process can differ by scheme and district.</p>
+ <ol id="steps" style="margin-top:16px"><li><b>Pick the place.</b> Use the map to choose a block, then visit two or three villages and note the real numbers. Census figures are from 2011.</li><li><b>Meet the District Development Manager (DDM).</b> Take a one-page idea, your past NABARD work and the questions below. Ask what is open this year.</li><li><b>Collect proof.</b> List the SHGs by name with bank loan details for MEDP and LEDP. For TDF and watershed, do a feasibility visit with a technical person.</li><li><b>Line up partners.</b> A trainer or KVK, a buyer, and a bank branch that says yes in writing.</li><li><b>Write the proposal</b> in NABARD's own format, which the DDM will give. For SDP, apply on the NABSKILL portal.</li><li><b>Submit through the DDM</b> and keep the plan page here up to date with the stage.</li><li><b>After sanction,</b> keep attendance, photos, bills and income records from the first day. They decide the next grant.</li></ol></section><section class="band" id="rules">
+ <h2>How the money works</h2>
+ <table class="stack"><thead><tr><th>Scheme</th><th>Who it trains or supports</th><th>Size and length</th><th>Amount used in this planner</th></tr></thead><tbody>
+ <tr><td><b>MEDP</b></td><td>Members of mature SHGs that already have bank finance</td><td>15 days; 30 people, or 20 in LWE and Aspirational districts. Trainees are followed for six months</td><td>Up to ₹1.50 lakh for 30, pro rata (₹5,000 a person)</td></tr>
+ <tr><td><b>LEDP</b></td><td>15 to 30 SHGs in neighbouring villages doing similar work</td><td>Batches of 25 to 30; support over two credit cycles</td><td>Farm: ₹4.86 lakh (30 to 60 people) or ₹9.60 lakh (60 to 120). Off-farm: ₹7.00 lakh (30 to 60) or ₹10.80 lakh (60 to 90)</td></tr>
+ <tr><td><b>TDF</b></td><td>Tribal families, through orchards or other livelihoods, with support for landless families</td><td>Jharkhand projects ran 2 to 7 years with 180 to 1,420 families</td><td>₹75,000 a family, the general rate since 2023-24. North-Eastern, hilly and difficult areas get ₹81,000. Up to ₹25 lakh more per project for a plan to sustain it</td></tr>
+ <tr><td><b>FPO</b></td><td>Farmers forming a new company or cooperative, guided by an NGO</td><td>Five years; 350 members in difficult areas, 700 elsewhere</td><td>Up to ₹16.60 lakh for each FPO. Up to ₹5.00 lakh for business development is extra and not counted here</td></tr>
+ <tr><td><b>SDP</b></td><td>Rural youth, for jobs or self-employment</td><td>About 30 trainees each in Jharkhand in 2021-22. Apply through the NABSKILL portal</td><td>₹15,500 a trainee, the 2021-22 Jharkhand average (15 programmes, 450 trainees, ₹69.91 lakh)</td></tr>
+ </tbody></table>
+ <p class="note" style="margin-top:14px">NABARD prints the LEDP amounts under one heading, “Revision in MEDP/LEDP guidelines”, without saying which scheme they belong to. They are read here as LEDP because MEDP has its own ₹1.50 lakh limit. Confirm every amount with the DDM before you budget.</p>
+ <div class="two">
+  <div><h3>What NABARD asks a TDF applicant for</h3><ul><li>Agency data sheet and project area data sheet</li><li>Audited accounts for the past three years</li><li>Annual reports, and evaluation reports if you have them</li><li>Experience in natural resource work: horticulture, soil, water, forestry</li><li>Tribal share, landholding and landless families in the project villages</li><li>FCRA number, if you have one. If not, ask the DDM how to answer this</li></ul></div>
+  <div><h3>What NABARD Jharkhand said it wants</h3><ul><li>Skill training placed inside watershed and orchard (wadi) villages</li><li>MEDP and LEDP groups that grow into producer companies</li><li>Masonry, carpentry, primary processing and area-specific products</li><li>TDF projects beyond the usual mango orchard: lac, spices, livestock</li></ul><p class="note" style="margin-top:8px">From its 2022 annual report. Ask whether these are still priorities.</p></div>
+  <div><h3>Questions for your DDM</h3><ol><li>Which MEDP, LEDP and TDF projects are running now, and in which blocks?</li><li>Which blocks have had none?</li><li>What are the current rates and group sizes?</li><li>Is there budget left this financial year, or should we apply in April?</li><li>Would you accept a first TDF project of 200 to 300 families?</li></ol></div>
+ </div>
+</section><section class="band" style="background:var(--field)"><h2>Sources and limits</h2>
+ <div class="two"><div><ul id="srcs"></ul></div><div><ul>
+ <li>Block figures come from the Census 2011 block tables: <a href="https://censusindia.gov.in/nada/index.php/catalog/41038">Census of India, Primary Census Abstract by block</a>. Bigger towns are counted outside blocks, so block totals add up to less than the district. Block shares and village counts are worked out from those tables.</li>
+ <li>Blocks formed after 2011 (Bargarh, Kaliasole, Egarkund and Ramgarh in Palamu) are not drawn. Jharia has no block figures in the census file.</li>
+ <li>District figures, religion included, are Census 2011 from <a href="https://en.wikipedia.org/wiki/List_of_districts_of_Jharkhand">Wikipedia's district pages</a>. Religion is not published by block in these tables.</li>
+ <li>One District One Product: <a href="https://www.global-agriculture.com/india-region/identification-of-districts-under-pmfmes-scheme/">2024 list</a>. Aspirational Districts: <a href="https://www.niti.gov.in/sites/default/files/2022-09/List-of-Aspirational-Districts.pdf">NITI Aayog list</a>. Dumka, Gumla and Simdega were not visible in the extract checked.</li>
+ <li>NABARD office emails are from its 2022 report. Officers may have changed.</li>
+ <li>TDF documents: <a href="https://www.nabard.org/auth/writereaddata/tender/2109160010DPDFS2_Proforma_TDF.pdf">NABARD TDF proforma</a>.</li>
+ <li>Map outlines: <a href="https://github.com/udit-001/india-maps-data">india-maps-data</a> for districts and <a href="https://github.com/datta07/INDIAN-SHAPEFILES">INDIAN-SHAPEFILES</a> for blocks. For planning only.</li></ul></div></div></section></div>
+<div id="v-ask" hidden><section class="band"><div class="row" style="justify-content:space-between"><h2>Ask AI about NABARD</h2><button id="clear" type="button" hidden>New chat</button></div>
+<div id="chat" aria-live="polite"></div>
+<form id="askf"><label style="display:block"><span hidden>Your question</span><textarea id="aq" aria-label="Your question" maxlength="4000" placeholder="Type your question"></textarea></label><button class="go" id="send">Ask</button></form>
+<p class="note" style="font-size:14px;padding-bottom:20px">Answers come from Google Gemini and can be wrong, so confirm with the DDM. This uses Gemini's free version, and Google may use what you type to improve its products. Don't enter Aadhaar, bank or personal details.</p></section></div>
+</main>
+<footer class="band"><p>An independent planning guide, not linked to NABARD. Rates and rules change, so confirm them with the District Development Manager (DDM) before you apply.</p><p>Information collected in December 2026. Plans you save stay in your own browser.</p></footer>
+<noscript><p class="band">This site needs JavaScript. Please turn it on in your browser and reload.</p></noscript>
+<dialog id="dlg"><h3>Add a project you know of</h3><form id="nf" method="dialog" style="grid-template-columns:1fr 1fr">
+<label>District<select id="n-d"></select></label><label>Scheme<select id="n-s"><option>MEDP</option><option>LEDP</option><option>TDF</option><option>SDP</option></select></label>
+<label>Year<input id="n-y" type="number" min="1990" max="2040" required></label><label>Block<input id="n-b" list="nbl" maxlength="80"><datalist id="nbl"></datalist></label>
+<label style="grid-column:1/-1">Organisation<input id="n-o" maxlength="120" required></label><label style="grid-column:1/-1">Activity<input id="n-a" maxlength="160"></label>
+<button class="go">Save project</button><button type="button" id="ncancel">Cancel</button></form></dialog>
+<div id="toast" role="status" hidden><span></span><button>Undo</button></div>
+<script src="data.js"></script><script src="schemes.js"></script><script src="map.js"></script><script src="blocks.js"></script><script src="app.js"></script><script src="chat.js"></script>
+</body></html>

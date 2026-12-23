@@ -1,0 +1,27 @@
+NABARD SCHEMES IN JHARKHAND: PUTTING THE SITE ONLINE
+
+You need Node.js on the computer (https://nodejs.org).
+
+1. Open settings.js in Notepad.
+   - Type your password between the quotes (at least 10 characters).
+   - Paste your Gemini key between the quotes. Get one at https://aistudio.google.com/apikey
+   - Save.
+
+2. TO USE IT ON THIS COMPUTER: double-click start.cmd. The login page opens in your browser.
+   Do not use Live Server or double-click index.html. They cannot run the login or the AI.
+
+TO PUT IT ONLINE
+
+3. Open this folder in File Explorer, click the address bar, type powershell and press Enter.
+
+4. Run these one at a time:
+   npx.cmd netlify-cli login
+   npx.cmd netlify-cli link            (choose your existing site; skip this if you have none)
+   npx.cmd netlify-cli deploy --prod
+
+5. Open your site. You should see the login page. If the map opens without a login, something went wrong.
+
+IMPORTANT
+- Do not drag and drop this folder onto Netlify. The login and chat may not run, and settings.js could become public.
+- Do not share this folder after you fill in settings.js.
+- To change a password, key or person: edit settings.js and run the deploy command again.
